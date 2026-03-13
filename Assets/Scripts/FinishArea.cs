@@ -14,8 +14,6 @@ public class FinishArea : MonoBehaviour
 
     void RestartScene()
     {
-
-       // int currentIndex = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(0);
     }
 }
